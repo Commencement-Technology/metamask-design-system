@@ -21,7 +21,7 @@
     "expo-status-bar": "~1.6.0",
     "expo-system-ui": "~2.4.0",
     "react-native-reanimated": "~3.3.0",
-    "uuid": "^3.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.23.5",
